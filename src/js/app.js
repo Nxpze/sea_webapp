@@ -486,7 +486,7 @@ async function renderDashboard(container) {
 
   container.innerHTML = `
     <!-- Countdown & Trip Banner -->
-    <div class="card glass" style="background: linear-gradient(135deg, var(--color-primary-soft), var(--glass-bg));">
+    <div class="card glass hero-glass-card">
       <div style="display: flex; justify-content: space-between; align-items: center;">
         <div>
           <span class="badge badge-primary">เตรียมตัวไปทะเล</span>
@@ -500,7 +500,7 @@ async function renderDashboard(container) {
           </p>
         </div>
         ${state.weather ? `
-          <div style="text-align: right; background: var(--color-surface); padding: 8px 12px; border-radius: var(--radius-md); border: 1px solid var(--color-border);">
+          <div class="weather-mini-glass">
             <div style="font-size: 12px; color: var(--color-text-muted);">อากาศเกาะล้าน</div>
             <div style="font-size: 18px; font-weight: 700; color: var(--color-primary-strong);">${weatherPreview ? `${weatherPreview.tempMax}°C` : '-'}</div>
             <div style="font-size: 11px; color: var(--color-text-muted);">${weatherPreview ? weatherPreview.condition : 'ปกติ'}</div>
